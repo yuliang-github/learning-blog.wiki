@@ -15,7 +15,9 @@ INDEX `idx_key` (`normal_key`));
 表中，id为主键；uniq_key为唯一索引；normal_key为普通非唯一索引；no_key为普通列；
 
 一、主键索引
+
 场景一：表中无数据
+
 聚簇索引树上的间隙锁为：(-∞,+∞)
 ```SQL
 事务1
