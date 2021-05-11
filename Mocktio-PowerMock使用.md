@@ -1,5 +1,5 @@
 ## 1.如何使Mockito的注解生效
-方法1：给被测类添加@RunWith(MockitoJUnitRunner.class)注解
+### 方法1：给被测类添加@RunWith(MockitoJUnitRunner.class)注解
 ```java
 @RunWith(MockitoJUnitRunner.class)
 public class MockitoAnnotationTest {
@@ -7,7 +7,7 @@ public class MockitoAnnotationTest {
 }
 ```
 
-## 方法2：在初始化方法中使用MockitoAnnotations.initMocks(this)
+### 方法2：在初始化方法中使用MockitoAnnotations.initMocks(this)
 ```java
 @Before
 public void init() {
